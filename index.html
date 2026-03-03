@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <base target="_self">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Warehouse</title>
+    <meta name="description" content="Explore a importância, valores, diferenciais e aplicações do Data Warehouse no moderno mundo tecnológico.">
+    <meta name="keywords" content="data warehouse, business intelligence, big data, data science, data lake, tecnologia, análise de dados">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#1e40af",
+                        secondary: "#3b82f6",
+                        accent: "#60a5fa",
+                        darkblue: "#1e3a8a",
+                        lightblue: "#dbeafe"
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace']
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+
+    <link rel="icon" type="image/x-icon" href="https://picsum.photos/32?random=999">
+
+</head>
+
+<body class="min-h-screen bg-gradient-to-b from-blue-50 to-white font-sans text-gray-800">
+    <!-- Header e Navigation -->
+    <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-sm shadow-sm">
+        <nav class="container mx-auto px-4 py-4">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center space-x-2">
+                    <div class="w-10 h-10 bg-gradient-to-br from-primary to-secondary rounded-lg flex items-center justify-center">
+                        <i class="fas fa-database text-white text-xl"></i>
+                    </div>
+                    <h1 class="text-xl font-bold bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">DataWarehouse<span class="font-normal text-primary">.Girls</span></h1>
+                </div>
+                
+                <ul id="nav-menu" class="hidden md:flex space-x-8"></ul>
+                
+                <button id="mobile-menu-btn" class="md:hidden text-primary">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+            
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="md:hidden mt-4 hidden">
+                <ul id="mobile-nav-list" class="space-y-3"></ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative overflow-hidden bg-gradient-to-r from-blue-900 to-secondary py-16 md:py-24">
+        <div class="absolute inset-0 opacity-10">
+            <div class="absolute top-10 left-1/4 w-64 h-64 rounded-full bg-white"></div>
+            <div class="absolute bottom-10 right-1/4 w-80 h-80 rounded-full bg-white"></div>
+        </div>
+        <div class="container mx-auto px-4 relative">
+            <div class="max-w-3xl mx-auto text-center">
+                <h2 class="text-3xl md:text-5xl font-bold text-white mb-6 leading-tight"> <span > Data Warehouse</span></h2>
+                <h3 class="text-3xl md:text-3xl font-bold text-blue-100 mb-6 leading-tight">A ferramenta que revolucionou as análise de dados</h3>
+                <p class="text-xl text-blue-100 mb-10">Um repositório centralizado de dados organizados, integrados e históricos, criado para apoiar decisões estratégicas por meio de análises e relatórios.</p>
+                <a href="#valores" class="inline-flex items-center bg-white text-primary px-8 py-3 rounded-lg font-semibold hover:bg-blue-50 transition-all transform hover:-translate-y-1 shadow-lg">
+                    <span>Explorar Tecnologia</span>
+                    <i class="fas fa-arrow-down ml-3"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-4 py-12">
+        <!-- Values Section -->
+        <section id="valores" class="mb-20 scroll-mt-20">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-primary mb-4">Valores do Data Warehouse</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">Princípios fundamentais que envolvem a implementação e gestão de data warehouses</p>
+            </div>
+            <div id="values-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6"></div>
+        </section>
+
+        <!-- Importance Section -->
+        <section id="importancia" class="mb-20 bg-gradient-to-r from-blue-100 to-blue-200 rounded-2xl p-8 scroll-mt-20">
+            <div class="max-w-4xl mx-auto">
+                <h2 class="text-3xl md:text-4xl font-bold text-primary mb-8 text-center">Importância Estratégica</h2>
+                <div id="importance-list" class="space-y-6"></div>
+            </div>
+        </section>
+
+        <!-- Differentiators Section -->
+        <section id="diferencial" class="mb-20 scroll-mt-20">
+            <h2 class="text-3xl md:text-4xl font-bold text-primary mb-12 text-center"> Funcionamento por Etapas  </h2>
+            <div id="differentiators-container" class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+                <div>
+                    <img src="mao.jpg" alt="Dashboard de análise de dados moderno" class="rounded-xl shadow-xl w-full">
+                </div>
+                <div id="differentiators-list" class="space-y-6"></div>
+            </div>
+        </section>
+
+        <!-- Applications Section -->
+        <section id="aplicacoes" class="mb-20 scroll-mt-20">
+            <h2 class="text-3xl md:text-4xl font-bold text-primary mb-12 text-center">Aplicações Práticas</h2>
+            <div id="applications-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+        </section>
+
+        <!-- Comparison Section -->
+        <section id="comparacao" class="mb-20 bg-gradient-to-br from-darkblue to-primary rounded-2xl p-8 md:p-12 scroll-mt-20">
+            <div class="text-center mb-10">
+                <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">Por que o Data Warehouse se Destaca?</h2>
+                <p class="text-blue-200 max-w-3xl mx-auto">Comparação com outras tecnologias do ecossistema de dados</p>
+            </div>
+            
+            <div class="overflow-x-auto">
+                <table class="min-w-full bg-white/10 backdrop-blur-sm rounded-xl overflow-hidden">
+                    <thead>
+                        <tr class="bg-white/20">
+                            <th class="py-4 px-6 text-left text-white font-bold">Tecnologia</th>
+                            <th class="py-4 px-6 text-left text-white font-bold">Foco Principal</th>
+                            <th class="py-4 px-6 text-left text-white font-bold">Funções do DW</th>
+                            <th class="py-4 px-6 text-left text-white font-bold">Caso de Uso Ideal</th>
+                        </tr>
+                    </thead>
+                    <tbody id="comparison-table"></tbody>
+                </table>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gradient-to-b from-gray-900 to-gray-800 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+                <div>
+                    <div class="flex items-center space-x-2 mb-4">
+                        <div class="w-10 h-10 bg-gradient-to-br from-accent to-blue-400 rounded-lg flex items-center justify-center">
+                            <i class="fas fa-database text-white text-xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold">DataWarehouse<span class="font-normal text-accent">.Girls</span></h3>
+                    </div>
+                    <p class="text-gray-400">Estudantes em soluções de armazenamento e análise de dados para negócios inteligentes.</p>
+
+                    <div class="flex items-center space-x-2 mb-4">
+
+                        <p class="text-gray-400"> <span style="font-weight: bold;">Pesquisa:</span> Catarina Espósito, Lana Sayuri, Laura Pelusso</p> 
+                    </div>
+
+                </div>
+            
+            
+            <div class="border-t border-gray-700 pt-8 text-center text-gray-400">
+                <p>&copy; 2026 DataWarehouse.Girls - Site para fins educacionais.</p>
+                
+                <p> Desenvolvido por <span style="font-weight: bold;"> Lara Estevão Lacerda </span></p>
+            </div>
+        </div>
+    </footer>
+
+
+    <script>
+        // Data Layer
+        const navigationData = [
+            { "label": "Valores", "href": "#valores", "icon": "fas fa-star" },
+            { "label": "Importância", "href": "#importancia", "icon": "fas fa-chart-line" },
+            { "label": "Funcionamento", "href": "#diferencial", "icon": "fas fa-bolt" },
+            { "label": "Aplicações", "href": "#aplicacoes", "icon": "fas fa-cogs" },
+            { "label": "Comparação", "href": "#comparacao", "icon": "fas fa-balance-scale" }
+        ];
+
+        const valuesData = [
+            { 
+                "title": "Integridade dos Dados", 
+                "description": "Garante que os dados armazenados estejam corretos e organizados, evitando erros e informações duplicadas.",
+                "icon": "fas fa-shield-alt",
+                "color": "from-blue-500 to-cyan-400"
+            },
+            { 
+                "title": "Escalabilidade", 
+                "description": "Capacidade de crescimento contínuo para atender demandas crescentes de dados e usuários.",
+                "icon": "fas fa-expand-arrows-alt",
+                "color": "from-purple-500 to-blue-400"
+            },
+            { 
+                "title": "Desempenho", 
+                "description": "Permite consultas rápidas mesmo com grande quantidade de dados, facilitando a análise de informações.",
+                "icon": "fas fa-tachometer-alt",
+                "color": "from-green-500 to-teal-400"
+            },
+            { 
+                "title": "Segurança e Confiabilidade",
+                "description": "Dados e informações consistentes e protegidos, garantindo controle e segurança na tomada de decisões.",
+                "icon": "fas fa-lock",
+                "color": "from-red-500 to-pink-400"
+            }
+        ];
+
+        const importanceData = [
+            {
+                "title": "Tomada de Decisão Baseada em Dados",
+                "description": "Fornece dados organizados e confiáveis como uma única fonte da verdade, eliminando inconsistências e permitindo decisões estratégicas fundamentadas dentro de uma empresa."
+            },
+            {
+                "title": "Integração de Dados Heterogêneos",
+                "description": "Consolida informações de múltiplas fontes (ERP, CRM, sistemas legados) em um formato padronizado e analítico."
+            },
+            {
+                "title": "Análise Histórica de Dados",
+                "description": "Armazena dados históricos que permitem identificar padrões, tendências e realizar previsões para planejamento futuro."
+            },
+            {
+                "title": "Otimização de Processos Operacionais",
+                "description": "Reduz a carga dos sistemas transacionais, separando ambientes operacionais dos analíticos para melhor performance."
+            }
+        ];
+
+        const differentiatorsData = [
+            {
+                "title": "1) Coleta de Dado ", 
+                "description": " Extrai dados de diferentes sistemas da empresa, como vendas, financeiro e cadastro de clientes, para reunir e integrar informações de múltiplas fontes em um único lugar."
+            },
+            {
+                "title": "2) Transformação dos Dados", 
+                "description": "Os dados passam por limpeza, correção de erros e padronização de formatos para garantir uma anásise de melhor qualidade e confiabilidade."
+            },
+            {
+                "title": "3) Armazenamento e Histórico",
+                "description": "Após tratados, os dados são armazenados por longos períodos de forma estruturada e organizados por temas de forma estratégica."
+            },
+            {
+                "title": "4) Análise e Geração de Relatórios",
+                "description": "Ferramentas de BI utilizam os dados para gerar relatórios, gráficos e comparações, permitindo identificar padrões e apoiar decisões mais vantajosas."
+            }
+        ];
+
+        const applicationsData = [
+            {
+                "title": "Surporte a Business Intelligence",
+                "description": "O Data Warehouse reúne e organiza dados de todos os setores para gerar relatórios, gráficos e dashboards que ajudam na análise estratégica.",
+                "icon": "fas fa-chart-bar",
+                img: "bi.webp"
+            },
+            {
+                "title": "Análise Financeira",
+                "description": "Ele armazena o histórico financeiro da empresa e permite comparar receitas, despesas e lucros ao longo do tempo.",
+                "icon": "fas fa-shopping-cart",
+                img: "futuro.jpg"
+            },
+            {
+                "title": "Varejo e E-commerce",
+                "description": "Centraliza dados de vendas e clientes, permitindo analisar produtos mais vendidos, padrões de compra e controle de estoque.",
+                "icon": "fas fa-truck",
+                img: "comer.jpg"
+            },
+            {
+                "title": "Saúde e Análise Médica",
+                "description": "Organiza dados de atendimentos, exames e internações para facilitar a gestão hospitalar, análise de eficácia de tratamentos e o planejamento de recursos.",
+                "icon": "fas fa-heartbeat",
+                img: "med.webp"
+            },
+            {
+                "title": "Finanças e Risk Management",
+                "description": "Conformidade regulatória, detecção de fraudes e análise de risco de crédito.",
+                "icon": "fas fa-coins",
+                img: "fin.png"
+            },
+            {
+                "title": "Educação",
+                "description": "Armazena dados acadêmicos, permitindo analisar desempenho dos alunos, frequência e índices de evasão.",
+                "icon": "fas fa-bullhorn",
+                img: "edu.jpeg"
+            }
+        ];
+
+        const comparisonData = [
+            {
+                "technology": "Data Science",
+                "focus": "Modelos preditivos e algoritmos",
+                "differentiator": "DW fornece dados tratados para alimentar modelos",
+                "useCase": "Quando precisa de dados limpos para treinar algoritmos"
+            },
+            {
+                "technology": "Business Intelligence",
+                "focus": "Visualização e relatórios",
+                "differentiator": "DW é a fonte estruturada para BI",
+                "useCase": "Para criar dashboards com dados confiáveis"
+            },
+            {
+                "technology": "Big Data",
+                "focus": "Volume, variedade e velocidade",
+                "differentiator": "DW estrutura dados para análise, Big Data lida com brutos",
+                "useCase": "Para análise estruturada de grandes volumes"
+            },
+            {
+                "technology": "Data Lake",
+                "focus": "Armazenamento de dados brutos",
+                "differentiator": "DW tem schema definido, Data Lake é schema-on-read",
+                "useCase": "Quando precisa de análise estruturada e performance"
+            }
+        ];
+
+        const footerLinksData = [
+            { "label": "Início", "href": "#" },
+            { "label": "Sobre", "href": "#" },
+            { "label": "Blog", "href": "#" },
+            { "label": "Contato", "href": "#" },
+            { "label": "Privacidade", "href": "#" },
+            { "label": "Termos", "href": "#" }
+        ];
+
+        const socialLinksData = [
+            { "platform": "LinkedIn", "icon": "fab fa-linkedin", "href": "#", "color": "hover:text-blue-400" },
+            { "platform": "Twitter", "icon": "fab fa-twitter", "href": "#", "color": "hover:text-blue-300" },
+            { "platform": "GitHub", "icon": "fab fa-github", "href": "#", "color": "hover:text-gray-300" },
+            { "platform": "YouTube", "icon": "fab fa-youtube", "href": "#", "color": "hover:text-red-400" }
+        ];
+
+        // Render Functions
+        function renderNavigation(items) {
+            return items.map(item => `
+                <li>
+                    <a href="${item.href}" class="flex items-center text-gray-700 hover:text-primary font-medium transition-colors">
+                        <i class="${item.icon} mr-2"></i>
+                        ${item.label}
+                    </a>
+                </li>
+            `).join("");
+        }
+
+        function renderValues(items) {
+            return items.map(item => `
+                <div class="bg-white rounded-xl p-6 shadow-lg hover:shadow-xl transition-shadow border border-gray-100">
+                    <div class="inline-flex p-3 rounded-lg bg-gradient-to-br ${item.color} mb-4">
+                        <i class="${item.icon} text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">${item.title}</h3>
+                    <p class="text-gray-600">${item.description}</p>
+                </div>
+            `).join("");
+        }
+
+        function renderImportance(items) {
+            return items.map((item, index) => `
+                <div class="bg-white/50 backdrop-blur-sm rounded-xl p-6 border border-blue-100">
+                    <div class="flex items-start">
+                        <div class="flex-shrink-0 w-10 h-10 bg-primary rounded-lg flex items-center justify-center text-white font-bold mr-4">${index + 1}</div>
+                        <div>
+                            <h3 class="text-xl font-bold text-primary mb-2">${item.title}</h3>
+                            <p class="text-gray-700">${item.description}</p>
+                        </div>
+                    </div>
+                </div>
+            `).join("");
+        }
+
+        function renderDifferentiators(items) {
+            return items.map(item => `
+                <div class="flex items-start space-x-4">
+                    <div class="flex-shrink-0 w-6 h-6 bg-accent rounded-full mt-1 flex items-center justify-center">
+                        <i class="fas fa-check text-white text-xs"></i>
+                    </div>
+                    <div>
+                        <h4 class="text-lg font-semibold text-gray-800 mb-2">${item.title}</h4>
+                        <p class="text-gray-600">${item.description}</p>
+                    </div>
+                </div>
+            `).join("");
+        }
+
+        function renderApplications(items) {
+            return items.map(item => `
+                <div class="bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-1">
+                    <div class="relative overflow-hidden h-48">
+                        <img src="${item.img}" alt="${item.title}" class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-t from-primary/60 to-transparent"></div>
+                        <div class="absolute top-4 right-4 w-12 h-12 bg-white rounded-full flex items-center justify-center">
+                            <i class="${item.icon} text-primary text-xl"></i>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-800 mb-3">${item.title}</h3>
+                        <p class="text-gray-600">${item.description}</p>
+                    </div>
+                </div>
+            `).join("");
+        }
+
+        function renderComparisonTable(items) {
+            return items.map(item => `
+                <tr class="border-b border-white/10 hover:bg-white/5 transition-colors">
+                    <td class="py-4 px-6 font-semibold text-white">${item.technology}</td>
+                    <td class="py-4 px-6 text-blue-100">${item.focus}</td>
+                    <td class="py-4 px-6 text-accent font-medium">${item.differentiator}</td>
+                    <td class="py-4 px-6 text-blue-100">${item.useCase}</td>
+                </tr>
+            `).join("");
+        }
+
+        function renderFooterLinks(items) {
+            return items.map(item => `
+                <li>
+                    <a href="${item.href}" class="text-gray-400 hover:text-accent transition-colors">${item.label}</a>
+                </li>
+            `).join("");
+        }
+
+        function renderSocialLinks(items) {
+            return items.map(item => `
+                <a href="${item.href}" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center ${item.color} transition-colors">
+                    <i class="${item.icon} text-lg"></i>
+                </a>
+            `).join("");
+        }
+
+        // Initialize Page Content
+        document.addEventListener("DOMContentLoaded", function() {
+            // Navigation
+            document.getElementById("nav-menu").innerHTML = renderNavigation(navigationData);
+            document.getElementById("mobile-nav-list").innerHTML = renderNavigation(navigationData);
+            
+            // Main Content
+            document.getElementById("values-grid").innerHTML = renderValues(valuesData);
+            document.getElementById("importance-list").innerHTML = renderImportance(importanceData);
+            document.getElementById("differentiators-list").innerHTML = renderDifferentiators(differentiatorsData);
+            document.getElementById("applications-grid").innerHTML = renderApplications(applicationsData);
+            document.getElementById("comparison-table").innerHTML = renderComparisonTable(comparisonData);
+            
+            // Footer
+            document.getElementById("footer-links").innerHTML = renderFooterLinks(footerLinksData);
+            document.getElementById("social-links").innerHTML = renderSocialLinks(socialLinksData);
+            
+            // Mobile Menu Toggle
+            const mobileMenuBtn = document.getElementById("mobile-menu-btn");
+            const mobileMenu = document.getElementById("mobile-menu");
+            
+            mobileMenuBtn.addEventListener("click", function() {
+                mobileMenu.classList.toggle("hidden");
+                const icon = mobileMenuBtn.querySelector("i");
+                if (mobileMenu.classList.contains("hidden")) {
+                    icon.classList.remove("fa-times");
+                    icon.classList.add("fa-bars");
+                } else {
+                    icon.classList.remove("fa-bars");
+                    icon.classList.add("fa-times");
+                }
+            });
+            
+            // Smooth Scrolling for Navigation Links
+            document.addEventListener("click", function(event) {
+                const link = event.target.closest("a[href^='#']");
+                if (!link) return;
+                
+                const href = link.getAttribute("href");
+                if (href === "#") return;
+                
+                event.preventDefault();
+                const target = document.querySelector(href);
+                if (target) {
+                    // Close mobile menu if open
+                    mobileMenu.classList.add("hidden");
+                    mobileMenuBtn.querySelector("i").classList.remove("fa-times");
+                    mobileMenuBtn.querySelector("i").classList.add("fa-bars");
+                    
+                    // Smooth scroll
+                    target.scrollIntoView({
+                        behavior: "smooth",
+                        block: "start"
+                    });
+                }
+            });
+            
+            // Contact Modal
+            const contactBtn = document.getElementById("contact-btn");
+            const contactModal = document.getElementById("contact-modal");
+            const closeModal = document.getElementById("close-modal");
+            const contactForm = document.getElementById("contact-form");
+            
+            contactBtn.addEventListener("click", function() {
+                contactModal.classList.remove("hidden");
+            });
+            
+            closeModal.addEventListener("click", function() {
+                contactModal.classList.add("hidden");
+            });
+            
+            contactModal.addEventListener("click", function(event) {
+                if (event.target === contactModal) {
+                    contactModal.classList.add("hidden");
+                }
+            });
+            
+            contactForm.addEventListener("submit", function(event) {
+                event.preventDefault();
+                alert("Obrigado pelo seu interesse! Em breve nossa equipe entrará em contato.");
+                contactModal.classList.add("hidden");
+                contactForm.reset();
+            });
+            
+            // Add animation on scroll
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: "0px 0px -50px 0px"
+            };
+            
+            const observer = new IntersectionObserver(function(entries) {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add("animate-fadeIn");
+                    }
+                });
+            }, observerOptions);
+            
+            // Observe sections for animation
+            document.querySelectorAll("section").forEach(section => {
+                observer.observe(section);
+            });
+        });
+
+        // Add CSS for fade-in animation
+        const style = document.createElement("style");
+        style.textContent = `
+            @keyframes fadeIn {
+                from { opacity: 0; transform: translateY(20px); }
+                to { opacity: 1; transform: translateY(0); }
+            }
+            .animate-fadeIn {
+                animation: fadeIn 0.6s ease-out forwards;
+            }
+            .scroll-mt-20 {
+                scroll-margin-top: 5rem;
+            }
+        `;
+        document.head.appendChild(style);
+    </script>
+</body>
+</html>
